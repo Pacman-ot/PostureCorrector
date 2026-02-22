@@ -2,6 +2,12 @@
 
 **Intelligent, background-ready posture monitoring powered by AI.**
 
+---
+
+**🌐 Live Version:** [www.theposturefixer.vercel.app](https://www.theposturefixer.vercel.app)
+
+---
+
 PostureAI uses your webcam and MediaPipe Pose to monitor your alignment in real-time. Designed to run seamlessly in the background, it provides subtle alerts when you slouch, lean, or drop your head, helping you build a healthier workspace habit.
 
 ---
